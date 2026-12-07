@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "inbound": 0,
   "outbound": 0,
   "total": 1,
   "last_scheduled_hour": 5,
   "daily_inbound_mmsi": [],
   "daily_outbound_mmsi": [],
-  "daily_inbound": 4,
-  "daily_outbound": 2,
-  "last_run": "2026-12-06T20:26:11.965318+00:00"
+  "daily_inbound": 2,
+  "daily_outbound": 1,
+  "last_run": "2026-12-07T07:59:23.295760+00:00"
 }

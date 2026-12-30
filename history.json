@@ -6,7 +6,7 @@
   "last_scheduled_hour": 5,
   "daily_inbound_mmsi": [],
   "daily_outbound_mmsi": [],
-  "daily_inbound": 4,
-  "daily_outbound": 2,
-  "last_run": "2026-12-30T14:13:09.781154+00:00"
+  "daily_inbound": 6,
+  "daily_outbound": 3,
+  "last_run": "2026-12-30T23:34:46.647907+00:00"
 }
